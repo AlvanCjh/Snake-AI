@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Training Outputs
+model/
+*.pth
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Distribution / Build
+dist/
+build/
+*.egg-info/
